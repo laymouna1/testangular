@@ -1,0 +1,17 @@
+<div class="container mt-4" *ngIf="residence">
+  <h1>Residence Details</h1>
+
+  <div class="card" style="width: 18rem;">
+    <div class="card-body">
+      <h5 class="card-title">{{ residence.name }}</h5>
+      <p>{{ residence.address }}</p>
+      <p>{{ residence.status }}</p>
+      <p>{{ residence.created_at | date }}</p>
+      <p>{{ residence.updated_at | date }}</p>
+    </div>
+  </div>
+
+  <button class="btn btn-secondary mt-3" routerLink="/list">
+    Back
+  </button>
+</div>
